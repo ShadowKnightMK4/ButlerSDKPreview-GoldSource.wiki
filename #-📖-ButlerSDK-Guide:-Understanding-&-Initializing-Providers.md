@@ -1,4 +1,3 @@
-```markdown
 # ButlerSDK Guide: Understanding & Initializing Providers
 
 [Home](Home) | [Architecture Overview](Architecture-Overview) | [Tool Sandboxing](Tool-Sandboxing) | [TrenchCoat Context](TrenchCoat-Context)
@@ -106,4 +105,3 @@ Allows providers to participate in Butler's mid-stream retry loop, catching netw
 ## 4.0 Preprocessors (PPR / `IButlerChatPreprocessor`) (OPTIONAL)
 
 Sits between the chat history and the provider to sanitize, transform, or rewrite conversation history before provider translation occurs.
-```

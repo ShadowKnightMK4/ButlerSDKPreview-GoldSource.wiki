@@ -43,7 +43,9 @@ If you are doing quick local dev work with *tools you completely control and tru
 Jeeves.ToolSurfaceScope = ToolSurfaceScope.AllAccess;
 ```
 
-> **# 🚨⚠️ BEWARE - Trading fail closed for convience !** 
-> Setting `AllAccess` effectively turns off the 2-Check Bouncer Pattern. It allows *any* valid ButlerSDK tool to be successfully added via `AddTool()` and the runtime resolve effecively when checking compares the tool's self-declared permssions with the authority (chat object) and sees all permissions are green lit.  Do not use this in production if you are executing untrusted LLM outputs with sensitive tools!
+> **# 🚨⚠️ BEWARE - Trading fail closed for ease of use !** 
+
+
+> Setting `ToolSurfaceScope.AllAccess` effectively turns off the 2-Check Bouncer Pattern. It allows *any* valid ButlerSDK tool to be successfully added via `AddTool()` and the runtime resolve effecively when checking compares the tool's self-declared permssions with the authority (chat object) and sees all permissions are green lit.  Do not use this in production if you are executing untrusted LLM outputs with sensitive tools!
 
 ***

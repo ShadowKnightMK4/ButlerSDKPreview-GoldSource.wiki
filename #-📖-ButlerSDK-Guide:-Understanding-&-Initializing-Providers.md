@@ -63,7 +63,7 @@ Butler jarvis = new Butler(
 
 ---
 
-## 2.0 How Providers and ButlerSDK Communicate
+## 2.0 How Providers and ButlerSDK Communicate - _(needed if you want to write your own)_
 
 ### 2.1 The Core Client Factory (`IButlerChatCreationProvider`)
 

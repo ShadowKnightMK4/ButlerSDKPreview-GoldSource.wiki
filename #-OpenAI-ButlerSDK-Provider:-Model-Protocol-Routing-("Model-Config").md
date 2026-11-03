@@ -1,8 +1,8 @@
 
-# OpenAI ButlerSDK Provider: Model Protocol Routing ("Model Config")
+# OpenAI ButlerSDK Provider 1.3.0: Model Protocol Routing ("Model Config")
 
 ### Overview
-Modern OpenAI model families differ in how they handle function calling and tool execution. While older models tend operate through the traditional **Chat Completion API**, newer architectures (such as the Astra and GPT-5/6 series) utilize OpenAI's structured **Response Endpoint** and GPT-6 series in particular wants Response end points for function calls, one of ButlerSDK's main features.
+Modern OpenAI model families differ in how they handle function calling and tool execution. While older models tend operate through the traditional **Chat Completion API**, newer architectures (such as the Astra and GPT-5/6 series) utilize OpenAI's structured **Response Endpoint** and GPT-6 series in particular wants Response end points for function calls, one of ButlerSDK's main features. This is currently in the `ProviderShim-DeepSeek-Vertex` branch with plans to role to main branch.
 
 **Model Config** is an internal routing engine specific within `ButlerOpenAiProvider`. It inspects the target model string and dynamically dispatches requests to either the **Chat Completion** or **Response** sub-engine, aiming to let your your code downstream interact with all models through Butler's unified Chat Completion abstraction without needing to know or care which underlying protocol is running and get function calls.  Please note that the targeted model also *must* support function calls.
 
